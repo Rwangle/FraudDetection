@@ -57,13 +57,12 @@ I led the experiment design, including the three-dataset comparison and the appr
 | `FDproject_Roger.R` | Early data exploration and cleaning in R |
 | `XGBoost.ipynb` | XGBoost model (the saved output is from an early test run, not the final results) |
 | `LightGBM_Melody.ipynb` | LightGBM model |
-
-The CatBoost modeling code is not in this repo yet.
+| `CatBoost_model.py` | CatBoost model, from the project report. It expects cleaned CSV files that are not in this repo; the names are listed at the top of the script. |
 
 ## Running it
 
 1. Download `train_transaction.csv` and `train_identity.csv` from the [Kaggle competition page](https://www.kaggle.com/competitions/ieee-fraud-detection/data) and put them in the repo folder. The data is not included here.
-2. Install the packages: `pip install pandas numpy scikit-learn matplotlib seaborn xgboost lightgbm jupyter`
+2. Install the packages: `pip install pandas numpy scikit-learn matplotlib seaborn xgboost lightgbm catboost jupyter`
 3. Start with `Full_Data_Processing.ipynb`, then open the model notebooks. Some notebooks use different file names or paths, so update those first.
 
 ## Limitations
