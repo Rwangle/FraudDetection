@@ -62,7 +62,7 @@ The CatBoost modeling code is not in this repo yet.
 
 ## Running it
 
-1. Download `train_transaction.csv` and `train_identity.csv` from the Kaggle link above and put them in the repo folder. The data is not included here.
+1. Download `train_transaction.csv` and `train_identity.csv` from the [Kaggle competition page](https://www.kaggle.com/competitions/ieee-fraud-detection/data) and put them in the repo folder. The data is not included here.
 2. Install the packages: `pip install pandas numpy scikit-learn matplotlib seaborn xgboost lightgbm jupyter`
 3. Start with `Full_Data_Processing.ipynb`, then open the model notebooks. Some notebooks use different file names or paths, so update those first.
 
